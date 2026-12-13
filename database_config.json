@@ -1,0 +1,19 @@
+{
+  "storage_provider": "Railway Volume",
+  "mount_path": "/data",
+  "database_file": "/data/bot_data.json",
+  "persistent_data_files": [
+    "bot_data.json",
+    "users_list.json",
+    "users_list.append",
+    "user_stats.json",
+    "user_balances_local.json",
+    "withdrawals_local.json",
+    "banned_users.json",
+    "bot_error.log",
+    "bot_audit.log"
+  ],
+  "polling_mode": "Telegram getUpdates long polling",
+  "replica_count": 1,
+  "note": "Do not run multiple replicas with the same bot token in long-polling mode."
+}
